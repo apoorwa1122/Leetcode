@@ -386,6 +386,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/apoorwa1122/Leetcode/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/apoorwa1122/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0934-bitwise-ors-of-subarrays](https://github.com/apoorwa1122/Leetcode/tree/master/0934-bitwise-ors-of-subarrays) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/apoorwa1122/Leetcode/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1732-minimum-one-bit-operations-to-make-integers-zero](https://github.com/apoorwa1122/Leetcode/tree/master/1732-minimum-one-bit-operations-to-make-integers-zero) |
@@ -523,6 +524,7 @@
 | ------- |
 | [0407-trapping-rain-water-ii](https://github.com/apoorwa1122/Leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/apoorwa1122/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/apoorwa1122/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/apoorwa1122/Leetcode/tree/master/0684-redundant-connection) |
 | [0794-swim-in-rising-water](https://github.com/apoorwa1122/Leetcode/tree/master/0794-swim-in-rising-water) |
 | [0820-find-eventual-safe-states](https://github.com/apoorwa1122/Leetcode/tree/master/0820-find-eventual-safe-states) |
@@ -616,6 +618,7 @@
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/apoorwa1122/Leetcode/tree/master/0386-lexicographical-numbers) |
 | [0417-pacific-atlantic-water-flow](https://github.com/apoorwa1122/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/apoorwa1122/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/apoorwa1122/Leetcode/tree/master/0684-redundant-connection) |
 | [0794-swim-in-rising-water](https://github.com/apoorwa1122/Leetcode/tree/master/0794-swim-in-rising-water) |
 | [0820-find-eventual-safe-states](https://github.com/apoorwa1122/Leetcode/tree/master/0820-find-eventual-safe-states) |
@@ -736,6 +739,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/apoorwa1122/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
 | [0231-power-of-two](https://github.com/apoorwa1122/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/apoorwa1122/Leetcode/tree/master/0326-power-of-three) |
+| [0672-bulb-switcher-ii](https://github.com/apoorwa1122/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0797-rabbits-in-forest](https://github.com/apoorwa1122/Leetcode/tree/master/0797-rabbits-in-forest) |
 | [0826-soup-servings](https://github.com/apoorwa1122/Leetcode/tree/master/0826-soup-servings) |
 | [0830-largest-triangle-area](https://github.com/apoorwa1122/Leetcode/tree/master/0830-largest-triangle-area) |
