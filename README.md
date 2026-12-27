@@ -384,6 +384,7 @@
 | [3797-design-spreadsheet](https://github.com/apoorwa1122/Leetcode/tree/master/3797-design-spreadsheet) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/apoorwa1122/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/apoorwa1122/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/apoorwa1122/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -800,6 +801,7 @@
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/apoorwa1122/Leetcode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3830-find-closest-person](https://github.com/apoorwa1122/Leetcode/tree/master/3830-find-closest-person) |
 | [3886-sum-of-sortable-integers](https://github.com/apoorwa1122/Leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/apoorwa1122/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -825,6 +827,7 @@
 | [3790-fruits-into-baskets-ii](https://github.com/apoorwa1122/Leetcode/tree/master/3790-fruits-into-baskets-ii) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/apoorwa1122/Leetcode/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3842-toggle-light-bulbs](https://github.com/apoorwa1122/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/apoorwa1122/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
